@@ -1415,7 +1415,7 @@ function Partners() {
       fallbackLogo: './partners/gln-next-gen-logo.png',
       description:
         'A transformational leadership experience designed to awaken students’ leadership, faith, and life journey. These leadership resources will activate young leaders to be a Force for Good in their world!',
-      url: 'https://nextgen.glni.org/',
+      url: 'https://globalleadership.org/',
     },
     {
       id: 'wea',
@@ -1433,7 +1433,7 @@ function Partners() {
       fallbackLogo: 'https://globalyouthforce.org/images/2026/04/06/fca-logo-horizontal-color.webp',
       description:
         'Since 1954, the Fellowship of Christian Athletes has been challenging coaches and athletes on the professional, college, high school, junior high and youth levels to use the powerful medium of athletics to impact the world for Jesus Christ. FCA focuses on serving local communities by equipping, empowering and encouraging people to make a difference for Christ through the local FCA huddles.',
-      url: 'https://metrochicagofca.org/',
+      url: 'https://www.fca.org/',
     },
     {
       id: 'aea',
@@ -1452,6 +1452,30 @@ function Partners() {
       description:
         'ICETE advances quality and collaboration in global theological education to strengthen and accompany the church in its mission. ICETE is a global community, sponsored by seven regional associations of theological schools, to enable international interaction and collaboration among all those concerned for the enhancement of evangelical theological education worldwide.',
       url: 'https://icete.info/',
+    },
+    {
+      id: 'lamgambo',
+      name: 'Lamgambo Pulse Music',
+      logo: './partners/lamgambo-logo.jpg',
+      description:
+        "Lamgambo is Kiswahili for mighty sound. For over a decade they have answered God's call to inspire, instruct and inform Christ-centered worship leaders — and to bring world-class music to Kenya's most important gatherings.",
+      url: 'https://www.lamgambo.com/',
+    },
+    {
+      id: 'reshape-egypt',
+      name: 'Re-Shape (Egypt)',
+      logo: './partners/reshape-egypt-logo.png',
+      description:
+        'Since 2016, Reshape Egypt has been empowering youth through sports and experiential learning. Their programs help children and teens (ages 4–18) develop leadership, teamwork, and character while fostering values that last a lifetime.',
+      url: 'https://reshapego.com/egypt/',
+    },
+    {
+      id: 'yfc-brazil',
+      name: 'Youth For Christ (Brazil)',
+      logo: './partners/yfc-brazil-logo.png',
+      description:
+        'Youth for Christ Brazil celebrated 70 years of ministry in 2022. During this time they have developed a strong ministry in schools and camps, reaching +25,000 young leaders every year.',
+      url: 'https://yfci.org/nation/br/',
     },
   ]
 
@@ -1590,7 +1614,7 @@ function Partners() {
                       }`}
                     onError={(e) => {
                       // Fallback to official web URL if local load fails
-                      if (e.currentTarget.src !== partner.fallbackLogo) {
+                      if (partner.fallbackLogo && e.currentTarget.src !== partner.fallbackLogo) {
                         e.currentTarget.src = partner.fallbackLogo
                       }
                     }}

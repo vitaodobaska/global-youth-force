@@ -77,7 +77,7 @@ export default function ImpactReportPage({ onBackToHome, onOpenPartnerModal }) {
       accent: '#5BA4E5',
       globeImg: './impact-report/brazil-globe.png',
       paragraphs: [
-        "Keith, Ana, Mariana, and Vitor gathered in São Paulo to attend Dunamis Con '26, an event that brought together over 20,000 young leaders. It was a great moment for the Youth Force team!",
+        "In collaboration with the GLS Next Gen, Keith, Ana, Mariana, and Vitor gathered in São Paulo to attend Dunamis Con '26, an event that brought together over 20,000 young leaders!",
         'Following the conference, the team also met with local leaders who are making a massive impact across the country.',
       ],
       highlightQuote: 'God is on the move in Brazil.',
@@ -131,6 +131,14 @@ export default function ImpactReportPage({ onBackToHome, onOpenPartnerModal }) {
         {
           src: './impact-report/egypt-cade-mariam.png',
           caption: 'Cade and Mariam preparing for a new season together',
+        },
+        {
+          src: './impact-report/egypt-dgroup-cafe.jpg',
+          caption: 'Fellowship and discipleship time with young leaders in Egypt',
+        },
+        {
+          src: './impact-report/egypt-dgroup-fellowship.jpg',
+          caption: 'Gathering with our d-group and local youth in Egypt',
         },
       ],
     },
