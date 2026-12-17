@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { CONNECT_WITH_US_URL } from './constants'
 import {
   ArrowLeft,
   ArrowRight,
@@ -23,7 +24,7 @@ const IMPACT_REPORT_PDF_URL =
 
 const CURRENT_YEAR = new Date().getFullYear()
 
-export default function ImpactReportPage({ onBackToHome, onOpenPartnerModal }) {
+export default function ImpactReportPage({ onBackToHome }) {
   const [activeRegion, setActiveRegion] = useState('all')
   const [lightboxImage, setLightboxImage] = useState(null)
 
@@ -282,13 +283,15 @@ export default function ImpactReportPage({ onBackToHome, onOpenPartnerModal }) {
               <span>Download PDF</span>
               <ExternalLink size={12} className="opacity-70" />
             </a>
-            <button
-              onClick={onOpenPartnerModal}
+            <a
+              href={CONNECT_WITH_US_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-signal text-xs md:text-sm"
               style={{ padding: '10px 22px' }}
             >
               <span>Connect With Us</span>
-            </button>
+            </a>
           </div>
         </div>
       </header>
@@ -339,13 +342,15 @@ export default function ImpactReportPage({ onBackToHome, onOpenPartnerModal }) {
               <ExternalLink size={13} className="opacity-75" />
             </a>
 
-            <button
-              onClick={onOpenPartnerModal}
+            <a
+              href={CONNECT_WITH_US_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-xs font-mono tracking-widest text-[#74A5D4] bg-white/5 hover:bg-white/10 border border-[#239CEC]/30 transition-all"
             >
               <span>Connect With Us</span>
               <ArrowRight size={14} />
-            </button>
+            </a>
           </div>
         </div>
       </section>
@@ -703,12 +708,14 @@ export default function ImpactReportPage({ onBackToHome, onOpenPartnerModal }) {
             Your prayers, generosity, and partnership make it possible to support local teams in Cuba, empower ministries in Kenya and Egypt, and connect thousands of young leaders across Brazil and beyond.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            <button
-              onClick={onOpenPartnerModal}
+            <a
+              href={CONNECT_WITH_US_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-signal text-xs font-mono tracking-widest"
             >
               <span>Connect With Us</span>
-            </button>
+            </a>
             <a
               href={IMPACT_REPORT_PDF_URL}
               target="_blank"
