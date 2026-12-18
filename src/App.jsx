@@ -1049,12 +1049,12 @@ function Footer() {
           </p>
           <div className="flex items-center gap-6">
             <a
-              href="https://globalyouthforce.org"
+              href="https://theglobalyouthforce.org"
               target="_blank"
               rel="noopener noreferrer"
               className="font-mono text-xs text-[#74A5D4]/70 hover:text-white transition-colors flex items-center gap-1"
             >
-              <span>globalyouthforce.org</span>
+              <span>theglobalyouthforce.org</span>
               <ExternalLink size={11} />
             </a>
           </div>
